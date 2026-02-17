@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Educação Financeira Já</title>
+  <meta name="description" content="Landing page e blog sobre a falta de educação financeira nas escolas — com conteúdo prático e simples." />
+  <style>
+    :root{
+      --bg:#0b1220; --card:#121b2f; --txt:#eaf0ff; --muted:#a9b3d1; --accent:#4f8cff;
+      --border:rgba(255,255,255,.10);
+    }
+    *{ box-sizing:border-box; font-family: Arial, sans-serif; }
+    body{ margin:0; background:var(--bg); color:var(--txt); }
+    a{ color:inherit; text-decoration:none; }
+    header{
+      padding:16px 20px; position:sticky; top:0; z-index:10;
+      background:rgba(11,18,32,.88); backdrop-filter: blur(8px);
+      border-bottom:1px solid var(--border);
+      display:flex; align-items:center; justify-content:space-between;
+    }
+    .logo{ font-weight:900; letter-spacing:.3px; }
+    nav a{ margin-left:14px; color:var(--muted); }
+    nav a:hover{ color:var(--txt); }
+
+    .container{ max-width:1040px; margin:0 auto; padding:24px 18px 40px; }
+    .card{
+      background:var(--card); border:1px solid var(--border); border-radius:18px;
+      padding:18px; box-shadow:0 14px 40px rgba(0,0,0,.28);
+    }
+    .hero{ display:grid; grid-template-columns: 1.25fr .75fr; gap:16px; align-items:stretch; }
+    h1{ margin:0 0 10px; font-size:38px; line-height:1.1; }
+    p{ margin:0 0 12px; color:var(--muted); line-height:1.55; }
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center; gap:10px;
+      padding:12px 14px; border-radius:12px; border:1px solid rgba(255,255,255,.14);
+      background:var(--accent); color:#fff; font-weight:800; cursor:pointer;
+    }
+    .btn.secondary{ background:transparent; color:var(--txt); }
+    .btn:active{ transform: translateY(1px); }
+    .pill{
+      display:inline-block; padding:7px 10px; border-radius:999px;
+      border:1px solid rgba(255,255,255,.14); color:var(--muted); font-size:12px;
+    }
+    .row{ display:flex; gap:10px; flex-wrap:wrap; }
+    .grid3{ display:grid; grid-template-columns: repeat(3, 1fr); gap:14px; margin-top:14px; }
+    .kpi{ display:grid; grid-template-columns: 1fr; gap:6px; }
+    .kpi strong{ font-size:22px; }
+    .split{ display:grid; grid-template-columns: 1fr 1fr; gap:14px; margin-top:14px; }
+    input, textarea{
+      width:100%; padding:12px; border-radius:12px; border:1px solid rgba(255,255,255,.14);
+      background:#0f1730; color:var(--txt); outline:none;
+    }
+    textarea{ min-height:110px; resize:vertical; }
+    footer{ padding:18px; text-align:center; color:var(--muted); border-top:1px solid var(--border); }
+
+    @media (max-width: 900px){
+      .hero{ grid-template-columns:1fr; }
+      .grid3{ grid-template-columns:1fr; }
+      .split{ grid-template-columns:1fr; }
+      h1{ font-size:32px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">📚 Educação Financeira Já</div>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#solucao">Solução</a>
+      <a href="blog.html">Blog</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="card">
+        <div class="row" style="margin-bottom:10px;">
+          <span class="pill">Para alunos</span>
+          <span class="pill">Para pais</span>
+          <span class="pill">Para escolas</span>
+        </div>
+        <h1>Por que a escola não ensina a lidar com dinheiro?</h1>
+        <p>
+          Muita gente aprende a decorar fórmulas, mas sai da escola sem saber
+          <strong>fazer um orçamento</strong>, <strong>entender juros</strong> ou <strong>evitar dívidas</strong>.
+          Isso vira problema real na vida adulta.
+        </p>
+        <div class="row" style="margin-top:10px;">
+          <button class="btn" id="cta">Quero aprender o básico</button>
+          <a class="btn secondary" href="blog.html">Ler o blog →</a>
+        </div>
+        <p style="margin-top:12px; font-size:13px;">
+          Conteúdo simples, direto e sem “economês”.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2 style="margin:0 0 10px;">O problema em 3 pontos</h2>
+        <div class="kpi">
+          <strong>1) Falta de base</strong>
+          <p>Sem educação financeira, a pessoa cai em dívidas e decisões ruins.</p>
+        </div>
+        <div class="kpi">
+          <strong>2) Juros & cartão</strong>
+          <p>Juros compostos podem enriquecer… ou destruir.</p>
+        </div>
+        <div class="kpi">
+          <strong>3) Vida real</strong>
+          <p>Trabalho, salário, impostos, metas — ninguém explica direito.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="card" style="margin-top:16px;">
+      <h2 style="margin:0 0 10px;">Sobre o projeto</h2>
+      <p>
+        A ideia aqui é transformar educação financeira em algo que todo estudante entende:
+        exemplos do dia a dia, linguagem simples e exercícios rápidos.
+      </p>
+      <p>
+        O objetivo não é “ficar rico”, é <strong>tomar decisões melhores</strong> e ganhar controle.
+      </p>
+    </section>
+
+    <section id="solucao" style="margin-top:16px;">
+      <div class="grid3">
+        <div class="card">
+          <h3 style="margin:0 0 8px;">Aulas curtas</h3>
+          <p>Textos e vídeos curtos pra aprender sem ficar perdido.</p>
+        </div>
+        <div class="card">
+          <h3 style="margin:0 0 8px;">Exercícios reais</h3>
+          <p>Orçamento, metas, cartão, dívidas e investimentos básicos.</p>
+        </div>
+        <div class="card">
+          <h3 style="margin:0 0 8px;">Blog educativo</h3>
+          <p>Posts com exemplos e “passo a passo” pra aplicar na vida.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="card" style="margin-top:16px;">
+      <h2 style="margin:0 0 10px;">Contato</h2>
+      <p>Quer levar esse conteúdo pra sua escola? Me manda uma mensagem.</p>
+      <div class="split">
+        <div>
+          <input id="nome" placeholder="Seu nome" />
+          <div style="height:10px;"></div>
+          <input id="email" placeholder="Seu e-mail" />
+        </div>
+        <div>
+          <textarea id="mensagem" placeholder="Sua mensagem"></textarea>
+        </div>
+      </div>
+      <div class="row" style="margin-top:10px;">
+        <button class="btn" id="enviar">Enviar</button>
+        <span id="status" style="color:var(--muted); align-self:center;"></span>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="year"></span> Educação Financeira Já — <a href="blog.html" style="text-decoration:underline; color:var(--muted);">Blog</a>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    document.getElementById("cta").addEventListener("click", () => {
+      // rola até o blog (link) ou contato
+      window.location.href = "blog.html";
+    });
+
+    document.getElementById("enviar").addEventListener("click", () => {
+      const nome = document.getElementById("nome").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const mensagem = document.getElementById("mensagem").value.trim();
+      const status = document.getElementById("status");
+
+      if(!nome || !email || !mensagem){
+        status.textContent = "Preencha nome, e-mail e mensagem.";
+        return;
+      }
+      status.textContent = "Mensagem pronta ✅ (se quiser, eu conecto pra enviar de verdade).";
+    });
+  </script>
+</body>
+</html>
